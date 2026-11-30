@@ -81,6 +81,19 @@ nav a:hover {
     font-size: 0.9rem;
 }
 
+.main-footer p {
+    margin: 0.2rem 0;
+}
+
+.footer-link {
+    color: #00C9FF;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
 .auth-buttons-header {
     display: flex;
     align-items: center;

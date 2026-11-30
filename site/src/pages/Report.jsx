@@ -102,6 +102,10 @@ const Report = () => {
                 <div className="report-panel">
                     <p>Le signalement est réservé aux utilisateurs Essensys.</p>
                     <p>Connectez-vous avec votre compte Essensys pour déclarer un bug ou un incident.</p>
+                    <p>
+                        Vous ne pouvez pas vous connecter ? Écrivez à{' '}
+                        <a href="mailto:support@essensys.fr">support@essensys.fr</a>.
+                    </p>
                     <Link className="report-primary" to={`/login?return=${encodeURIComponent(`/signaler?type=${kind}`)}`}>
                         Se connecter pour signaler
                     </Link>

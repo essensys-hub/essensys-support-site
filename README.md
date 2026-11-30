@@ -32,6 +32,11 @@ Le projet Essensys Domotique est composé de plusieurs briques logicielles hébe
 - [ ] Maquettes UI/UX
 - [ ] Développement du site (Stack technique à valider : Next.js / React)
 
+## 🛟 Support
+
+- Signaler un bug ou un incident : [www.essensys.fr/signaler](https://www.essensys.fr/signaler) (compte requis)
+- Écrire au support : [support@essensys.fr](mailto:support@essensys.fr)
+
 ## 🤝 Contribuer
 
 Les contributions sont les bienvenues ! Si vous êtes designer, développeur ou rédacteur, n'hésitez pas à proposer des Pull Requests.
