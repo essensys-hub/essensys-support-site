@@ -129,6 +129,7 @@ const Layout = () => {
             </main>
             <footer className="main-footer">
                 <p>© 2026 Projet Communautaire Essensys - v1.0.0</p>
+                <p>Support : <a href="mailto:support@essensys.fr" className="footer-link">support@essensys.fr</a></p>
             </footer>
         </div>
     );

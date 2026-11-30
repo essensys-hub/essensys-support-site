@@ -63,6 +63,29 @@ const Support = () => {
                         </li>
                     </ul>
                 </div>
+
+                <div className="support-doc-section">
+                    <div className="support-doc-header">
+                        {/* Mail Icon */}
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00C9FF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginRight: '10px' }}>
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <h2 style={{ fontSize: '1.4rem', margin: 0 }}>Contacter le support</h2>
+                    </div>
+                    <ul className="support-doc-list">
+                        <li style={{ marginBottom: '10px' }}>
+                            <Link to="/signaler" className="support-doc-link">
+                                <span style={{ marginRight: '8px', fontSize: '0.8em' }}>▶</span> Signaler un problème (bug ou incident)
+                            </Link>
+                        </li>
+                        <li>
+                            <a href="mailto:support@essensys.fr" className="support-doc-link">
+                                <span style={{ marginRight: '8px', fontSize: '0.8em' }}>▶</span> Écrire à support@essensys.fr
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
     );

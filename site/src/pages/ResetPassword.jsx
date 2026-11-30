@@ -112,7 +112,7 @@ const ResetPassword = () => {
                     return;
                 }
                 if (res.status === 403) {
-                    setError('Ce compte est désactivé. Contactez le support.');
+                    setError('Ce compte est désactivé. Contactez le support : support@essensys.fr.');
                     return;
                 }
                 // invalid_token means the link died under us; anything else is a

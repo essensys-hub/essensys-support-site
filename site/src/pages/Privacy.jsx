@@ -46,7 +46,7 @@ Sur la page d'inscription, Cloudflare Turnstile peut charger un script tiers
 Voir aussi la bannière de consentement cookies.
 
 ## 7. Contact
-Pour toute demande, vous pouvez nous contacter via le support.
+Pour toute demande, vous pouvez nous contacter via le support ou à l'adresse support@essensys.fr.
 `;
 
 const Privacy = () => {
